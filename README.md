@@ -1,8 +1,7 @@
 
 **` Estudante de Engenharia da Computação `**
 
-Me chamo Gustavo Deves Bueno, tenho 23 anos e sou natural do Rio Grande do Sul. Atualmente, estou cursando Engenharia da Computação na UNISINOS(Universidade do Vale do Sinos). Sou apaixonado por tecnologia.
-
+Me chamo Gustavo Deves Bueno, tenho 24 anos e sou natural do Rio Grande do Sul. Atualmente, estou cursando Engenharia da Computação na UNISINOS(Universidade do Vale do Sinos). Atualmente estou estagiando no IGP(Instituto Geral de Perícias) como Suporte de TI.
 
 
 ## 🌐 Minhas Redes Sociais
